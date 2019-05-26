@@ -7,7 +7,7 @@ The four applications that make up the suite are:
 
 **Crispr** - an application that combines Helix plotfile chunks into Helix plot files or Helix arrays
 
-**Conqueror** - a miner that scans Helix plot files and delivers its findings to nigma server
+**Conqueror** - a miner that scans Helix plot files and delivers its findings to Enigma server
 
 **Enigma** - a server that decodes Conqueror findings and delivers deadline submissions to the pool or returns them to the miner for further processing, depending on the purchased licence.
 
