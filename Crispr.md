@@ -10,8 +10,8 @@ Prior to running Crispr, users will have to create Helix chunks using the [Compr
 
 Crispr is available for download at the dedicated Helix page of the [PoC-Consortium GitHub repository](https://github.com/PoC-Consortium/Helix/releases). The page currently offers 2 compiled versions of the application:
 
-* [crispr-0.1.0-x86_64-pc-windows-msvc.zip](https://github.com/PoC-Consortium/Helix/releases/download/1.0/crispr-0.1.0-x86_64-pc-windows-msvc.zip) for Windows systems, and
-* [crispr-0.1.0-x86_64-unknown-linux-gnu.tar.xz](https://github.com/PoC-Consortium/Helix/releases/download/1.0/crispr-0.1.0-x86_64-unknown-linux-gnu.tar.xz) for Linux systems.
+* [crispr-0.2.0-x86_64-pc-windows-msvc.zip](https://github.com/PoC-Consortium/Helix/releases/download/0.2.0/crispr-0.2.0-x86_64-pc-windows-msvc.zip) for Windows systems, and
+* [crispr-0.1.0-x86_64-unknown-linux-gnu.tar.xz](https://github.com/PoC-Consortium/Helix/releases/download/0.1.0/crispr-0.1.0-x86_64-unknown-linux-gnu.tar.xz) for Linux systems.
 
 The installation of Crispr is straightforward: unpack the archive and place the executable in the desired folder.
 
