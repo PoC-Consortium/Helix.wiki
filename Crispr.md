@@ -10,12 +10,12 @@ Prior to running Crispr, users will have to create Helix chunks using the [Compr
 
 Crispr is available for download at the dedicated Helix page of the [PoC-Consortium GitHub repository](https://github.com/PoC-Consortium/Helix/releases). The page currently offers 2 compiled versions of the application:
 
-* [crispr-0.2.0-x86_64-pc-windows-msvc.zip](https://github.com/PoC-Consortium/Helix/releases/download/0.2.0/crispr-0.2.0-x86_64-pc-windows-msvc.zip) for Windows systems, and
+* [crispr-0.3.0-x86_64-pc-windows-msvc.zip](https://github.com/PoC-Consortium/Helix/releases/download/0.3.0/crispr-0.3.0-x86_64-pc-windows-msvc.zip) for Windows systems, and
 * [crispr-0.1.0-x86_64-unknown-linux-gnu.tar.xz](https://github.com/PoC-Consortium/Helix/releases/download/0.1.0/crispr-0.1.0-x86_64-unknown-linux-gnu.tar.xz) for Linux systems.
 
 The installation of Crispr is straightforward: unpack the archive and place the executable in the desired folder.
 
-##### Note for Windows users: some antivirus software may report a false positive finding for the Crispr and automatically disable its' operation. In such cases, it is necessary to exclude the folder where Compressor is placed from virus scanning. To see the results of virus scan for Crispr, refer to the [VirusTotal website](https://www.virustotal.com/de/url/3c7df8239446c20f8a02a45645c834dc41aff21c4d6b9f62140bb325ddda488b/analysis/1558340442/).
+##### Note for Windows users: some antivirus software may report a false positive finding for the Crispr and automatically disable its' operation. In such cases, it is necessary to exclude the folder where Compressor is placed from virus scanning. To see the results of virus scan for Crispr, refer to the [VirusTotal website](https://www.virustotal.com/de/url/3671a496ab7cdd106dc25f9076cf30d6c2f5cfeb355de04d09bb9b049f8602f3/analysis/1558980465/).
 
 
 ## Hardware requirements
@@ -30,7 +30,7 @@ Exemplary Helix hardware setup:
 
 This setup will result in 160 TB/144 TiB Helix effective plot size with scan time of ~60 seconds. 
 
-To improve performance, additional staging drives can be used to store the chunks produced by the Compressor, which becomes the source drives for Crispr processing.
+To improve performance, additional staging drive, which has to be of size equal to the size of other HDDs in the setup, can be used to store the chunks produced by the Compressor, which becomes the source drives for Crispr processing.
 
 ## Run Crispr
 
@@ -43,7 +43,7 @@ On Windows systems, the command prompt is run by clicking the Windows button in 
 
 To run Crispr in the CLI, users should navigate to the location where the executable file is stored and run the application by typing `crispr`.
 
-![](https://i.imgur.com/FMV70Fj.png)
+![](https://i.imgur.com/648yVap.png)
 
 Once Crispr is running, a list of flags and options will be displayed to the user, which are used to configure the creation of Helix plot files and arrays from previously plotted chunks.
 
@@ -69,6 +69,6 @@ Available flags are:
 
 **-t, --target <target>:** defines the target path(s) where output Helix plot files or Helix arrays will be stored after merging has been completed. It is possible to provide multiple paths, in case of which the Helix array will be stored on multiple drives, which results in optimized scanning time. The target path is a mandatory setting.
 
-**-m, --mem <memcap>:** maximum amount of RAM memory to be used for merging. If the unit is not provided, the number will be interpreted as bytes. If the user provides the suffix, it will be interpreted as the unit: e.g. "-- mem 4GiB". if the parameter is omitted, the Cripsr will use all available RAM.
+**-m, --mem <memcap>:** maximum amount of RAM memory to be used for merging. If the unit is not provided, the number will be interpreted as bytes. If the user provides the suffix, it will be interpreted as the unit: e.g. "-- mem 4GiB". If the parameter is omitted, the Cripsr will use all available RAM.
 
 Supported suffixes are: B, KiB, MiB, GiB, TiB
