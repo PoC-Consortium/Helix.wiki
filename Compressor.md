@@ -8,10 +8,9 @@ Prior to running Compressor, users will have to create a Burst account, the nume
 
 ## Installation
 
-Compressor is available for download at the dedicated Helix page of the [PoC-Consortium GitHub repository](https://github.com/PoC-Consortium/Helix/releases). The page currently offers 2 compiled versions of the application:
+Compressor is available for download at the dedicated Helix page of the [PoC-Consortium GitHub repository](https://github.com/PoC-Consortium/Helix/releases). It is part of the Helix software suite:
 
-* [compressor-0.1.0-x86_64-pc-windows-msvc.zip](https://github.com/PoC-Consortium/Helix/releases/download/1.0/compressor-0.1.0-x86_64-pc-windows-msvc.zip) for Windows systems, and
-* [compressor-0.1.0-x86_64-unknown-linux-gnu.tar.xz](compressor-0.1.0-x86_64-unknown-linux-gnu.tar.xz) for Linux systems.
+* [https://github.com/PoC-Consortium/Helix/releases/tag/0.2.0]
 
 The installation of the Compressor is straightforward: unpack the archive and place the executable in the desired folder.
 
